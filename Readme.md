@@ -20,13 +20,13 @@ Each markdown file contains the original Lovable templates, examples, and prompt
 ---
 
 ## 🗂️ Repository Structure
-
+```
 ├── README.md
 ├── 00-individual-prompting.md
 ├── 01-using-screenshots.md
 ├── 02-figma-to-lovable-workflow.md
 └── 03-group-prototype-exercise.md
-
+```
 
 
 ---
